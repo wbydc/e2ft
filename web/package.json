@@ -30,7 +30,7 @@
     "oxc-parser": "0.159.0",
     "oxfmt": "0.79.0",
     "oxlint": "1.94.0",
-    "oxlint-tsgolint": "7.0.2007",
+    "oxlint-tsgolint": "7.0.2009",
     "typescript": "^7.0.2"
   }
 }
