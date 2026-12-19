@@ -1,4 +1,4 @@
-FROM node:26.14.0-bookworm-slim AS web
+FROM node:26.15.0-bookworm-slim AS web
 WORKDIR /app/web
 COPY web/package.json web/package-lock.json ./
 RUN npm ci --ignore-scripts
