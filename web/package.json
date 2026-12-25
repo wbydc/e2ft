@@ -17,7 +17,7 @@
     "integration": "playwright test --config playwright.integration.config.ts"
   },
   "dependencies": {
-    "@noble/curves": "2.4.0",
+    "@noble/curves": "2.5.0",
     "@noble/hashes": "2.4.0",
     "jsqr": "1.4.0",
     "uqr": "0.1.3"
