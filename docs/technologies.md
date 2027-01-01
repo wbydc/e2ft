@@ -136,7 +136,7 @@ middle holds two different keys and gets one chance in a million per attempt. Su
 side sent its share, so a relay cannot collect fresh shares until the codes happen to match.
 
 WebCrypto has SHA-512, HMAC, HKDF, AES-GCM and a random number generator, but it has no ristretto255 group
-operations. The project therefore imports `@noble/curves` 2.4.0 for the group math only. It is the only JavaScript
+operations. The project therefore imports `@noble/curves` 2.5.0 for the group math only. It is the only JavaScript
 crypto library the app imports. `web/src/crypto/cpace.ts` is a function-by-function transcription of the draft, and
 its tests check the draft's ristretto255 test vectors. `web/src/crypto/ristretto.ts` re-exports the noble primitives,
 esbuild builds it as `dist/ristretto.js`, and `web/src/net/signal.ts` loads it with `import()` when a room starts. The
