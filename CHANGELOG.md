@@ -7,6 +7,17 @@ an older peer stop working). A patch has only fixes.
 
 ## [Unreleased]
 
+## [0.17.2] - 2027-01-01
+
+Dependency updates only. Nothing changes in how the app works, and rooms work with a peer on 0.17.1.
+
+### Changed
+
+- The server uses tokio 1.54.2, serde 1.0.230, serde_json 1.0.157 and sha2 0.11.3. The key exchange's group math
+  comes from `@noble/curves` 2.5.0.
+- The image and CI build with Node.js 26.15.1 and Rust 1.100.1. The compose file and the Helm chart run coturn 4.19.2.
+- The checks and tests use TypeScript 7.1.2, oxlint 1.97.0, oxfmt 0.81.0 and Playwright 1.66.1.
+
 ## [0.17.1] - 2026-11-27
 
 Version 0.17.0 was tagged but never published: its build failed on the offer retry fixed below.
