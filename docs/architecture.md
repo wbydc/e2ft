@@ -272,9 +272,10 @@ The protocol details are in [protocol.md](protocol.md).
 
 Static files live in `web/public/`: `index.html`, `app.css`, `theme.js` (applies a saved theme before first paint),
 `sw.js` (streamed downloads and notification clicks), and the neutral theme in `ui/tokens.css` and
-`ui/components.css`. `web/scripts/` holds the build steps. `web/tests/e2e/` holds one Playwright spec per flow:
-`room`, `transfer`, `reconnect`, `join`, `settings`, `fun`, `qr`, `notify`, `legal` and `discover`, over
-`fixtures.ts`. `web/tests/integration/` holds the specs that need a real coturn, started by `web/scripts/coturn.sh`.
+`ui/components.css`. `web/scripts/` holds the build, check and test helpers. `web/tests/e2e/` holds one Playwright
+spec per flow: `room`, `transfer`, `reconnect`, `join`, `settings`, `fun`, `qr`, `notify`, `legal` and `discover`,
+over `fixtures.ts`. `web/tests/integration/` holds the specs that need a real coturn, started by
+`web/scripts/coturn.sh`.
 
 ## Room lifecycle
 

@@ -74,8 +74,8 @@ which keeps the bundle small and avoids a framework runtime.
 `/jsqr.js` and `/ristretto.js` are marked external in the main build and loaded with `import()` only when needed, so
 the initial bundle carries neither the QR decoder nor the curve math. `src/i18n/` holds one dictionary per UI language.
 `web/public/` holds the HTML page, `sw.js`, `theme.js`, the stylesheets and the neutral theme tokens. `tsc --noEmit`
-type-checks the source. Node 24 runs the unit tests directly with `--experimental-transform-types`, so there is no
-test transpiler.
+type-checks the source. Node only strips types, which rejects the constructor parameter properties the code uses, so
+`web/scripts/test-loader.mjs` compiles the unit tests' TypeScript with esbuild as Node loads it.
 
 ## WebRTC DataChannels
 
@@ -283,7 +283,7 @@ signing with a different secret never connects. With the same coturns running, `
 for user-entered TURN servers.
 
 Logic that does not need a browser is tested with Node's built-in test runner:
-`node --experimental-transform-types --test 'src/**/*.test.ts'`. Tests sit in a `__tests__/` folder beside their
+`cd web && npm test`. Tests sit in a `__tests__/` folder beside their
 module. They cover the CPace test vectors and key confirmation, invite parsing, seal round-trip, tamper, replay and
 reflection, chunk index binding, the reorder buffer, lane caps, saved settings, storage fallbacks, translation
 coverage and the version match between `Cargo.toml` and `web/package.json`.

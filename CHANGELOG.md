@@ -7,6 +7,11 @@ an older peer stop working). A patch has only fixes.
 
 ## [Unreleased]
 
+### Changed
+
+- The web unit tests compile TypeScript with esbuild, the compiler the build uses, through
+  `web/scripts/test-loader.mjs`; amaro is gone. A failing test now names the right source line.
+
 ## [0.17.2] - 2027-01-01
 
 Dependency updates only. Nothing changes in how the app works, and rooms work with a peer on 0.17.1.
